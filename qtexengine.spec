@@ -14,6 +14,7 @@ Source0: http://download.berlios.de/qtiplot/QTeXEngine-%{version}-opensource.zip
 Patch0: QTeXEngine-svn1552-path.patch
 # Fixes between 0.2 and svn1552 checkout
 Patch1: QTeXEngine-svn1552.patch
+BuildRequires:	make
 BuildRequires: qt4-devel doxygen
 
 %description
