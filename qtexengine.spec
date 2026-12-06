@@ -41,8 +41,8 @@ for developing applications that use %{name}.
 
 %prep
 %setup -q -n QTeXEngine
-%patch0 -p1
-%patch1 -p1
+%patch 0 -p1
+%patch 1 -p1
 
 rm -rf {example,test}/.svn
 
